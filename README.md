@@ -19,7 +19,7 @@ The plugin has the server and the skill:
 /plugin install uplora@uplora
 ```
 
-Then type `/mcp`, choose **uplora** and sign in.
+Then type `/mcp`, choose Uplora's server and sign in.
 
 ## Claude, ChatGPT and other assistants
 
