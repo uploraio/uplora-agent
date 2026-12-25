@@ -1,0 +1,14 @@
+{
+  "name": "uplora",
+  "displayName": "Uplora",
+  "description": "Write, check and schedule social media posts to 16 platforms from Claude Code, in your own Uplora workspace: Uplora's MCP server and the skill that teaches Claude to use it.",
+  "author": {
+    "name": "Uplora",
+    "email": "hello@uplora.io",
+    "url": "https://uplora.io"
+  },
+  "homepage": "https://developers.uplora.io/integrations/claude-code",
+  "repository": "https://github.com/uploraio/uplora-agent",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduler", "instagram", "tiktok", "youtube", "linkedin", "mcp", "skill"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "uplora",
+  "description": "Uplora's plugin for Claude Code",
+  "owner": {
+    "name": "Uplora",
+    "email": "hello@uplora.io",
+    "url": "https://uplora.io"
+  },
+  "plugins": [
+    {
+      "name": "uplora",
+      "source": "./",
+      "description": "Write, check and schedule social media posts to 16 platforms from Claude Code, in your own Uplora workspace",
+      "category": "marketing"
+    }
+  ]
+}
