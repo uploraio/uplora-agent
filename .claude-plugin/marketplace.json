@@ -10,7 +10,7 @@
     {
       "name": "uplora",
       "source": "./",
-      "description": "Write, check and schedule social media posts to 16 platforms from Claude Code, in your own Uplora workspace",
+      "description": "Write, check and schedule social media posts to 16 platforms from Claude Code, in your own Uplora workspace. YouTube takes drafts only.",
       "category": "marketing"
     }
   ]

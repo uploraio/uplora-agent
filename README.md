@@ -62,6 +62,11 @@ uplora draft --text "Studio tour, part 2" --to instagram,linkedin --media studio
 - "There's a typo in yesterday's Facebook post. Fix it."
 - "Which posts did best this month, and when should I post next?"
 
+## YouTube takes drafts only
+
+YouTube wants a person to approve every video. So an assistant writes and checks the draft, and you schedule it in Uplora. Your
+channel's name, playlists and numbers stay in Uplora.
+
 ## You decide what it may do
 
 You pick one when you connect. Uplora lists every connected assistant with what it may do, and **Disconnect** stops it at once.
