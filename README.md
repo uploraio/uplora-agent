@@ -5,7 +5,8 @@ Let Claude, ChatGPT, Cursor, Codex and other assistants write, check and schedul
 Pinterest, Mastodon, Google Business Profile, Telegram, Discord, Tumblr, WordPress and Slack, and each of the 16 platforms can
 have its own words.
 
-- **MCP server:** 26 tools at `https://uplora.io/api/mcp`. Your assistant signs in with Uplora, so there's no key to paste.
+- **MCP server:** 26 tools at `https://uplora.io/api/mcp`. Your assistant signs in with Uplora, so there's no key to paste. In the
+  [MCP registry](https://registry.modelcontextprotocol.io/?q=io.uplora) it's `io.uplora/uplora`.
 - **Skill:** [`SKILL.md`](skills/uplora/SKILL.md) teaches an assistant to draft first, check before it schedules, and every
   platform's rules.
 - **CLI:** [`uplora`](https://www.npmjs.com/package/uplora) for agents that work in a terminal. Every command answers JSON.
