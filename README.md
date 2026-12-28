@@ -1,5 +1,7 @@
 # Uplora for AI agents
 
+[![mcptry](https://mcptry.com/badge/io.uplora/uplora)](https://mcptry.com/servers/io.uplora/uplora)
+
 Let Claude, ChatGPT, Cursor, Codex and other assistants write, check and schedule your social media posts, in your own
 [Uplora](https://uplora.io) workspace. One post goes to TikTok, Instagram, YouTube, Facebook, X, LinkedIn, Threads, Bluesky,
 Pinterest, Mastodon, Google Business Profile, Telegram, Discord, Tumblr, WordPress and Slack, and each of the 16 platforms can
